@@ -9,6 +9,7 @@ file transfer, terminal helpers, and a data-first plugin model.
 ## Start Here
 
 - [What is ATL Terminal?](docs/getting-started/overview.md)
+- [Official downloads](docs/getting-started/official-downloads.md)
 - [Windows portable ZIP](docs/getting-started/windows-portable.md)
 - [Windows installer](docs/getting-started/windows-installer.md)
 - [LLM setup](docs/llm/overview.md)
@@ -25,5 +26,7 @@ file transfer, terminal helpers, and a data-first plugin model.
 
 ## Official Downloads
 
+Latest public preview: [v1.0.1](docs/releases/v1.0.1.md)
+
 Use only official ATL Terminal release links published by the project. Verify
-checksums when they are provided.
+checksums before installing or extracting.
