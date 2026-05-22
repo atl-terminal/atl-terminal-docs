@@ -21,6 +21,7 @@ file transfer, terminal helpers, and a data-first plugin model.
 
 ## Public Repositories
 
+- [Downloads and Releases](https://github.com/atl-terminal/atl-terminal)
 - [Plugin SDK](https://github.com/atl-terminal/atl-terminal-plugin-sdk)
 - [Curated Plugins](https://github.com/atl-terminal/atl-terminal-plugins)
 

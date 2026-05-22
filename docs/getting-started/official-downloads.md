@@ -4,6 +4,8 @@ Use only official ATL Terminal release links published by the project.
 
 Latest public preview: [v1.0.1](../releases/v1.0.1.md)
 
+Release home: https://github.com/atl-terminal/atl-terminal
+
 ## Recommended Release Assets
 
 - `ATL-Terminal-Portable.zip`
