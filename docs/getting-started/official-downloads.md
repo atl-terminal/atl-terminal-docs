@@ -1,33 +1,29 @@
 # Official Downloads
 
-Use only official ATL Terminal release links published by the project.
+Latest public preview: [ATL Terminal v1.0.7](https://github.com/atl-terminal/atl-terminal/releases/tag/v1.0.7).
 
-Latest public preview: [v1.0.1](../releases/v1.0.1.md)
+Assets:
 
-Release home: https://github.com/atl-terminal/atl-terminal
+- ATL-Terminal-Setup.exe
+- SHA256SUMS.txt
+- release.json
 
-## Recommended Release Assets
+No portable ZIP is published for this release. GitHub's automatic source ZIP
+and tar.gz are repository snapshots, not runnable application packages.
 
-- `ATL-Terminal-Portable.zip`
-- `ATL-Terminal-Setup.exe`
-- `SHA256SUMS.txt`
-- release notes
-
-## Verification
-
-When checksums are published, verify downloads before installing or extracting.
-
-PowerShell example:
+Verify the installer in PowerShell before running it:
 
 ```powershell
-Get-FileHash ".\ATL-Terminal-Portable.zip" -Algorithm SHA256
+Get-FileHash ".\ATL-Terminal-Setup.exe" -Algorithm SHA256
 ```
 
-Compare the output against the official checksum.
-
-## v1.0.1 Checksums
+Expected SHA256:
 
 ```text
-289EE069C0DA8BB261EF2EE2DBFA0A9F7346BAD34B3DE555E81CFACFE61EEF5A  ATL-Terminal-Portable.zip
-CF9363F98FEFF352AE2B2B7A75E9BF1CC27060B43814DFA94E96EC16A7B0287C  ATL-Terminal-Setup.exe
+2DA86BDB5F3D529567F5800D97BAB5F984B0BCDFA4796A83AB9AC8FEBE4F7333
 ```
+
+The installer is unsigned; SmartScreen may warn. A matching checksum establishes
+file integrity against this published value, not independent publisher identity.
+
+See [release notes](../releases/v1.0.7.md) and [installation](windows-installer.md).

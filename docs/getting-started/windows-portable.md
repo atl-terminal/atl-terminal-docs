@@ -1,28 +1,13 @@
-# Windows Portable ZIP
+# Windows Portable Packages
 
-The portable ZIP is intended for users who want to run ATL Terminal without a
-system-wide install.
+There is no portable ZIP in the current v1.0.7 public release. Use the
+[official installer](official-downloads.md). GitHub's source ZIP is not a
+portable application.
 
-## Steps
+For separately supplied portable builds, extract the complete package into a
+writable folder. Keep the runtime, libraries, plugins, and launcher together.
+Do not run from inside a ZIP viewer or move only the launcher.
 
-1. Download the official portable ZIP.
-2. Extract it to a normal writable folder, for example:
-
-```text
-C:\Tools\ATL Terminal
-```
-
-3. Run the included launcher.
-
-## Notes
-
-- Do not run directly from inside the ZIP viewer.
-- Keep the bundled runtime folders together with the launcher.
-- If Windows blocks the ZIP, open file properties and choose unblock before
-  extracting.
-- Keep API keys and saved sessions out of shared portable ZIP copies.
-
-## When to Use Portable
-
-Use portable for testing, lab machines, jump boxes, and environments where users
-do not have installer permissions.
+Never redistribute your working folder: it may contain API keys, passwords,
+connection profiles, chat history, or local memory. Distribute only a clean
+release package produced by the project.

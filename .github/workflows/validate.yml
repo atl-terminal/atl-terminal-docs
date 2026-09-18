@@ -12,3 +12,5 @@ jobs:
       - uses: actions/checkout@v4
       - name: Check docs
         run: perl tools/check_docs.pl
+      - name: Check local documentation links
+        run: perl -MTest::Harness -e 'runtests sort glob(q(t/*.t))'

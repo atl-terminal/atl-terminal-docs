@@ -27,7 +27,11 @@ file transfer, terminal helpers, and a data-first plugin model.
 
 ## Official Downloads
 
-Latest public preview: [v1.0.1](docs/releases/v1.0.1.md)
+Latest public preview: [v1.0.7](docs/releases/v1.0.7.md).
+
+The new community-plugin guidance integration is a development feature after
+v1.0.7. See [Plugin Center compatibility](docs/plugins/plugin-center.md) before
+expecting catalog packages to contribute to chat.
 
 Use only official ATL Terminal release links published by the project. Verify
 checksums before installing or extracting.
